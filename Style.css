@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f0c29; 
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+}
+
+header {
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #fff;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  color: #fff;
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255,110,196,0.6);
+}
+
+section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  padding: 20px;
+  flex-direction: column;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 40px 35px;
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 1s ease forwards;
+}
+
+.card h2 {
+  color: #ff6ec4;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.card p {
+  color: #ccc;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+button.bounce {
+  background: linear-gradient(90deg, #7873f5, #ff6ec4);
+  border: none;
+  padding: 12px 35px;
+  border-radius: 50px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button.bounce:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(255,110,196,0.6);
+}
+
+form input, form select, form button {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border: 1px solid #555;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+form input:focus, form select:focus {
+  outline: none;
+  border-color: #ff6ec4;
+  box-shadow: 0 0 10px rgba(255,110,196,0.5);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+  background: rgba(255,255,255,0.05);
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+  color: #fff;
+}
+
+th {
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background: rgba(255,255,255,0.05);
+}
+
+tr:hover {
+  background: rgba(255,110,196,0.2);
+  transition: all 0.3s ease;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #fff;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(5px);
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
